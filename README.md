@@ -1,3 +1,4 @@
+HEAD
 # Archi's Interior's — Official Website
 
 Modern, responsive website for Archi's Interior's Design Studio.
@@ -143,3 +144,6 @@ For code issues, check:
 ---
 
 Made with ❤️ by Tia (tanviflipflopdigital)
+=======
+# Archis-Interior
+>>>>>>> a8263288e9faa1d7131720a88160a5ac039fad43
